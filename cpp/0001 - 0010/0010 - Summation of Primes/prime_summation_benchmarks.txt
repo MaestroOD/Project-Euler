@@ -1,0 +1,20 @@
+naive summation, checking only odd candidates, incrementing factor checks from 2..sqrt, 1-stride
+
+142913828922
+
+real	0m1.477s
+user	0m1.472s
+sys	0m0.004s
+
+
+incrementing factor checks from 3..sqrt, 2-stride
+
+142913828922
+
+real	0m0.746s
+user	0m0.741s
+sys	0m0.005s
+
+crazy increase!
+
+bet we could use some bitmask tricks or some shit to improve.
